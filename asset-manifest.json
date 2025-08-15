@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Akshay-pocket-notes/static/css/main.82762b38.css",
+    "main.js": "/Akshay-pocket-notes/static/js/main.e79439e8.js",
+    "static/js/453.85651ebd.chunk.js": "/Akshay-pocket-notes/static/js/453.85651ebd.chunk.js",
+    "index.html": "/Akshay-pocket-notes/index.html",
+    "main.82762b38.css.map": "/Akshay-pocket-notes/static/css/main.82762b38.css.map",
+    "main.e79439e8.js.map": "/Akshay-pocket-notes/static/js/main.e79439e8.js.map",
+    "453.85651ebd.chunk.js.map": "/Akshay-pocket-notes/static/js/453.85651ebd.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.82762b38.css",
+    "static/js/main.e79439e8.js"
+  ]
+}
